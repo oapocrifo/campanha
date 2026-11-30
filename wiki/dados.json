@@ -4290,7 +4290,7 @@
    "tipo": "personagem",
    "nome": "Totza",
    "apelidos": [],
-   "resumo": "Mago elfo e ex-alquimista do grupo. Participou da limpeza dos gatos, tentou auxiliar na fuga na Pirâmide de Thoth e acabou sendo abatido pelos humanoides.",
+   "resumo": "Mago elfo que explorou as ruínas de Arden Vul com o grupo. Adquiriu equipamentos em Gosterwick, combateu um rato gigante e colheu plantas medicinais no platô. Conjurou a magia Sono contra um leão na ponte e novamente na Pirâmide de Thoth. Foi paralisado e morto pelos guardiões de Íbis ao tentar auxiliar os aliados.",
    "atributos": {
     "Raça": "Elfo",
     "Classe": "Mago",
@@ -8354,7 +8354,7 @@
    ]
   },
   "personagens/otis": {
-   "tipo": "personagem",
+   "tipo": "npc",
    "nome": "Otis",
    "apelidos": [],
    "resumo": "Guerreiro homem-fera porco que ingressou no grupo na Pousada do Sinal da Cabeça Quebrada. Adquiriu uma cota de malha de Cronos e participou da expedição ao sarcófago de pórfiro em Arden Vul, onde foi agarrado e fatalmente drenado por uma múmia.",
@@ -10507,8 +10507,8 @@
    "id": "p94",
    "texto": "Descobrir as propriedades arcanas e utilidade do amuleto metálico preservado em formato de Ankh encontrado nos escombros.",
    "aberta_em": "sessao-31",
-   "resolvida_em": null,
-   "como": ""
+   "resolvida_em": "sessao-38",
+   "como": "Kalvos utilizou o poder do amuleto de Ankh para destruir instantaneamente todos os esqueletos que atacaram o grupo."
   },
   {
    "id": "p95",
@@ -10640,8 +10640,8 @@
    "id": "p113",
    "texto": "Encontrar uma rota alternativa ou desobstruir os escombros da chaminé após o desabamento da estrutura.",
    "aberta_em": "sessao-34",
-   "resolvida_em": null,
-   "como": ""
+   "resolvida_em": "sessao-38",
+   "como": "A chaminé foi desobstruída e o grupo voltou a utilizá-la com sucesso para acessar as ruínas subterrâneas."
   },
   {
    "id": "p114",
