@@ -3258,7 +3258,7 @@
     "Eujo",
     "Iljo"
    ],
-   "resumo": "Mago humano recém-chegado a Gosterwick após viagens e estudos com companheiros élficos. Busca aprofundar suas artes arcanas e ingressar em confrarias de feiticeiros. Integrou a expedição rumo à Antiga Floresta ao lado de Abicon e Durlan, confrontando perigos selvagens com sua magia ofensiva.",
+   "resumo": "Mago humano que pesquisou poções na praça central de Gosterwick e adquiriu uma espada longa. Acompanhou o grupo ao Clube dos Praticantes Arcanos seguindo um mago idoso. Conjurou Mísseis Mágicos para defender Durlan do ataque de um leão. Acumulou exaustão por falta de água e pernoitou no mato.",
    "atributos": {
     "Jogador": "Victor",
     "Raça": "Humano",
@@ -8354,7 +8354,7 @@
    ]
   },
   "personagens/otis": {
-   "tipo": "npc",
+   "tipo": "personagem",
    "nome": "Otis",
    "apelidos": [],
    "resumo": "Guerreiro homem-fera porco que ingressou no grupo na Pousada do Sinal da Cabeça Quebrada. Adquiriu uma cota de malha de Cronos e participou da expedição ao sarcófago de pórfiro em Arden Vul, onde foi agarrado e fatalmente drenado por uma múmia.",
