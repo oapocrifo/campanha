@@ -10220,8 +10220,8 @@
    "id": "p53",
    "texto": "Investigar o segredo por trás do piso desgastado e das correntes de ar no topo da Pirâmide de Thoth.",
    "aberta_em": "sessao-18",
-   "resolvida_em": null,
-   "como": ""
+   "resolvida_em": "sessao-22",
+   "como": "O grupo alinhou os braços da estátua de Thoth no topo da pirâmide e revelou a escadaria secreta subterrânea que gerava a passagem de ar."
   },
   {
    "id": "p54",
@@ -10388,8 +10388,8 @@
    "id": "p77",
    "texto": "Descobrir a identidade e os ensinamentos de Deino, reverenciada por homens-lagarto e homens-fera em Arden Vul.",
    "aberta_em": "sessao-26",
-   "resolvida_em": null,
-   "como": ""
+   "resolvida_em": "sessao-27",
+   "como": "Os aventureiros descobriram que Deino é uma mulher de traços arconteanos reverenciada como a mãe de todos os homens-fera, capaz de encantar com canções nostálgicas."
   },
   {
    "id": "p78",
